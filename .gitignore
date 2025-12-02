@@ -1,0 +1,8 @@
+#ignoring all png and all things in data
+*.png
+data/
+
+#ignoring artefact documents (file system docs)
+.nfs*
+*.swap~
+*~
